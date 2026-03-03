@@ -166,8 +166,3 @@ ArrayList vs Array (based on experience)
 - Convenience: `ArrayList` integrates with Collections utilities and algorithms (`Collections.sort`, `Collections.binarySearch`). Arrays require `Arrays` helpers and manual management.
 - Use arrays when working with fixed-size, performance-critical inner loops; use `ArrayList` for typical application-level code where convenience and clarity matter.
 
-If you want, I can:
-- Rename `student.java` to `Student.java` for conventional casing.
-- Compile and run the interactive main app and capture sample output.
-- Add unit tests or refactor ID generation.
-
